@@ -1,0 +1,7 @@
+{
+  "doctor": [
+    "git",
+    { "tool": "ollama" },
+    { "tool": "runpodctl" }
+  ]
+}
